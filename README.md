@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @loveLaceLogic
 - 👀 I’m interested in math, business, and music.
 - 🌱 I’m currently learning python + java
-- 💞️ I’m looking to collaborate on gameDevelopment
 - 📫 How to reach me kristinachaleunsak@gmail.com
 - 😄 Pronouns: she/her
 - ⚡ Fun fact: pineapples goes on tacos! 
