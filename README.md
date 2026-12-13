@@ -1,16 +1,25 @@
-- 👋 Hi, I’m @loveLaceLogic
-- 👀 I’m interested in math, business, and music.
-- 🌱 I’m currently learning python + java
-- 📫 How to reach me kristinachaleunsak@gmail.com
-- 😄 Pronouns: she/her
-- ⚡ Fun fact: pineapples goes on tacos! 
+# Hi, I'm Kristina 👋
 
-<!---
-Hi! I’m loveLaceLogic — a computer science student at Louisiana State University of Alexandria passionate about solving problems through code and creating efficient, elegant solutions. Inspired by Ada Lovelace, the world’s first computer programmer, I believe in the power of logic, creativity, and innovation.
+I'm a computer science student at Louisiana State University of Alexandria. I work in patient access, and I build software for problems like the ones I see in healthcare workflows.
 
-My tech journey has been driven by curiosity and a love for complex mathematical structures and well-crafted code. As I continue to grow my skills, I’m building a portfolio of projects that showcase my knowledge and dedication — from algorithms and data structures to web development and software design.
+## Featured projects
 
-When I’m not coding, you’ll find me balancing life as a full-time student, working professional, and parent while chasing big dreams and bigger challenges.
+**[Aerospace Remaining Useful Life](https://github.com/loveLaceLogic/aerospace-rul-prediction)**
+Compares five models that predict when a jet engine needs maintenance, using NASA data.
+*Python, PyTorch, scikit-learn, Spring Boot, Streamlit*
 
-Let’s connect, collaborate, and create something incredible. 💻✨
---->
+**[No-Show Predictor](https://github.com/loveLaceLogic/noshow-predictor-pytorch)**
+Estimates the risk of a missed medical appointment, with a trained model behind a web form.
+*Python, PyTorch, FastAPI*
+
+**[Surgical Workflow Dashboard](https://github.com/loveLaceLogic/surgical-workflow-automation-dashboard)**
+Tracks surgical cases, insurance and lab readiness, and operating rooms using made-up data.
+*Java, Spring Boot, JavaScript*
+
+## Skills
+
+Python · Java · JavaScript · PyTorch · FastAPI · Spring Boot · Git
+
+## Contact
+
+📫 kristinachaleunsak@gmail.com
