@@ -18,7 +18,7 @@ Tracks surgical cases, insurance and lab readiness, and operating rooms using ma
 
 ## Open source
 
-Proposed a [new evaluation scenario](https://github.com/ibm-opensource/AssetOpsBench/issues) for IBM's AssetOpsBench on auditing claims made about engine-life prediction models.
+Proposed a [new evaluation scenario](https://github.com/ibm-opensource/AssetOpsBench/issues/753) for IBM's AssetOpsBench on auditing claims made about engine-life prediction models.
 
 ## Skills
 
