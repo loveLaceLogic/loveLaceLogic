@@ -16,6 +16,10 @@ Estimates the risk of a missed medical appointment, with a trained model behind 
 Tracks surgical cases, insurance and lab readiness, and operating rooms using made-up data.
 *Java, Spring Boot, JavaScript*
 
+## Open source
+
+Proposed a [new evaluation scenario](https://github.com/ibm-opensource/AssetOpsBench/issues) for IBM's AssetOpsBench on auditing claims made about engine-life prediction models.
+
 ## Skills
 
 Python · Java · JavaScript · PyTorch · FastAPI · Spring Boot · Git
